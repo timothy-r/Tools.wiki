@@ -5,3 +5,4 @@ For an incoming request, make a further request to a different host but with oth
 * headers
 * query string
 
+The code for this exists somewhere, it could be used to make requests to new services from legacy applications whilst providing access control in the legacy application.
